@@ -1,1 +1,2 @@
-Welcome to the research-lab wiki!
+こちらはMoneroのWhitePaperを日本語訳していくページです。
+自己学習用に始めたものになりますが、追加翻訳や誤り指摘などは歓迎です。
